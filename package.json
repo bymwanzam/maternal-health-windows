@@ -1,0 +1,37 @@
+{
+  "name": "maternal-health-windows",
+  "version": "1.0.1",
+  "description": "Maternal Health Risk Alert: Windows app that works offline and synchronises with the website.",
+  "private": true,
+  "type": "module",
+  "license": "BSD-3-Clause",
+  "scripts": {
+    "build": "vite build --mode desktop",
+    "test": "node --test src/lib/ src/mobile/",
+    "windows": "node scripts/build-windows.mjs",
+    "test:windows": "node desktop/test/desktop.e2e.mjs"
+  },
+  "dependencies": {
+    "html2canvas": "^1.4.1",
+    "jspdf": "^2.5.2",
+    "leaflet": "^1.9.4",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "react-router-dom": "^6.28.0",
+    "recharts": "^2.13.3",
+    "xlsx": "https://cdn.sheetjs.com/xlsx-0.20.3/xlsx-0.20.3.tgz"
+  },
+  "devDependencies": {
+    "@fontsource-variable/bricolage-grotesque": "^6.0.2",
+    "@fontsource-variable/figtree": "^6.0.0",
+    "@fontsource-variable/plus-jakarta-sans": "^6.0.1",
+    "@vitejs/plugin-react": "^4.3.4",
+    "electron": "^45.8.2",
+    "electron-builder": "^26.18.0",
+    "fake-indexeddb": "^6.2.9",
+    "vite": "^5.4.11"
+  },
+  "engines": {
+    "node": ">=22.5"
+  }
+}

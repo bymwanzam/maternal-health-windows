@@ -1,0 +1,18 @@
+/* Only in the Windows app */
+.syncbar { position: sticky; top: 0; z-index: 60; display: flex; align-items: center; justify-content: center; gap: 8px; min-height: 30px; padding: 5px 14px; font-size: 12.5px; font-weight: 600; text-decoration: none; background: #0a3529; color: #cfe9dd; }
+.syncbar i, .sync-state i { width: 8px; height: 8px; border-radius: 50%; background: #4ade80; flex: none; }
+.syncbar.off { background: #3b3f46; color: #f3f4f6; } .syncbar.off i, .sync-state.off i { background: #cbd5e1; }
+.syncbar.warn { background: #7c2d12; color: #ffedd5; } .syncbar.warn i, .sync-state.warn i { background: #fdba74; }
+.syncbar.busy i, .sync-state.busy i { background: #93c5fd; animation: syncpulse 1s ease-in-out infinite alternate; }
+@keyframes syncpulse { to { opacity: .25; } }
+@media print { .syncbar { display: none !important; } }
+.sync-card { margin-bottom: 14px; }
+.sync-state { display: flex; align-items: center; gap: 10px; }
+.sync-list { list-style: none; margin: 10px 0 0; padding: 0; }
+.sync-list li { padding: 12px 0; border-top: 1px solid var(--line, #e2e8f0); }
+.sync-list b { margin-right: 8px; } .sync-list small { opacity: .7; } .sync-list p { margin: 4px 0; }
+.sync-actions { display: flex; gap: 8px; flex-wrap: wrap; margin-top: 8px; }
+.sync-error { color: #b42318; }
+.signin-offline { margin: 14px 0 0; font-size: 14px; color: #fcd9a5; }
+/* Phones zoom in on a field whose text is smaller than this */
+@media (max-width: 760px) { input, select, textarea { font-size: 16px; } }

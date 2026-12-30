@@ -1,0 +1,11 @@
+{
+  "name": "maternal-health",
+  "productName": "Maternal Health",
+  "version": "1.0.1",
+  "description": "Maternal Health Risk Alert for Windows",
+  "author": "Maternal Health Risk Alert",
+  "license": "BSD-3-Clause",
+  "private": true,
+  "main": "main.cjs",
+  "serverUrl": "https://anc.rhduer.online"
+}

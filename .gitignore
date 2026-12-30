@@ -1,0 +1,8 @@
+node_modules/
+desktop/www/
+release/
+*.log
+.vscode/
+# A code signing certificate must never be in the repository
+*.pfx
+*.p12
